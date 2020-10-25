@@ -1,0 +1,1 @@
+[Official Discord](https://discord.com/invite/pnhSzb9) - [Pull Requests](https://github.com/RedstonecraftHD/statify-i18n/pulls)
